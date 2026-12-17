@@ -1,0 +1,24 @@
+Movies: 104 | TF-IDF features: 1818
+
+Recommendations for Inception
+  Tenet (2020) — 0.305 similarity
+  The Matrix (1999) — 0.198 similarity
+  Blade Runner 2049 (2017) — 0.198 similarity
+  Blade Runner (1982) — 0.195 similarity
+  Gravity (2013) — 0.189 similarity
+
+Recommendations for 3 Idiots
+  Chhichhore (2019) — 0.256 similarity
+  Queen (2013) — 0.209 similarity
+  Zindagi Na Milegi Dobara (2011) — 0.170 similarity
+  Dil Chahta Hai (2001) — 0.169 similarity
+  PK (2014) — 0.149 similarity
+
+Recommendations for Toy Story
+  Toy Story 2 (1999) — 0.350 similarity
+  Finding Dory (2016) — 0.338 similarity
+  Finding Nemo (2003) — 0.329 similarity
+  Up (2009) — 0.305 similarity
+  Moana (2016) — 0.159 similarity
+
+Movie title (Enter to quit): 
